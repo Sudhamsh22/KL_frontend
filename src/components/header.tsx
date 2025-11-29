@@ -1,6 +1,6 @@
 'use client';
 
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import {
   DropdownMenu,
@@ -12,7 +12,6 @@ import {
 } from '@/components/ui/dropdown-menu';
 import { SidebarTrigger } from '@/components/ui/sidebar';
 import { Home, LifeBuoy, LogOut, Settings } from 'lucide-react';
-import { cn } from '@/lib/utils';
 import Link from 'next/link';
 
 const pathToTitle: { [key: string]: string } = {
@@ -34,6 +33,12 @@ const getTitle = (path: string) => {
 
 export default function Header() {
   const pathname = usePathname();
+  const router = useRouter();
+
+  const handleLogout = () => {
+    // In a real app, you'd handle logout logic here
+    router.push('/');
+  };
 
   return (
     <header className="sticky top-0 z-10 flex h-16 items-center gap-4 border-b bg-background/80 px-4 backdrop-blur-sm md:px-6">
@@ -70,7 +75,7 @@ export default function Header() {
             <Link href="#"><LifeBuoy />Support</Link>
           </DropdownMenuItem>
           <DropdownMenuSeparator />
-          <DropdownMenuItem className="text-destructive focus:bg-destructive/10 focus:text-destructive">
+          <DropdownMenuItem onClick={handleLogout} className="text-destructive focus:bg-destructive/10 focus:text-destructive">
             <LogOut />
             Log out
           </DropdownMenuItem>

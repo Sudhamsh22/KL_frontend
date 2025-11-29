@@ -7,7 +7,7 @@ import {
   CardTitle,
 } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Gavel, Library, MessageSquare, Shield } from 'lucide-react';
+import { ArrowRight, Gavel, Library, MessageSquare } from 'lucide-react';
 import Image from 'next/image';
 
 const featureCards = [

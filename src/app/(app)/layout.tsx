@@ -1,10 +1,10 @@
 import Header from '@/components/header';
 import { SidebarNav } from '@/components/sidebar-nav';
 import {
-  Sidebar,
-  SidebarInset,
   SidebarProvider,
+  Sidebar,
   SidebarRail,
+  SidebarInset,
 } from '@/components/ui/sidebar';
 
 export default function AppLayout({
