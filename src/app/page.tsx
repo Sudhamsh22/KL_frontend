@@ -65,7 +65,7 @@ export default function HomePage() {
                 </div>
               </div>
                <Image
-                src="https://picsum.photos/seed/support/600/400"
+                src="https://storage.googleapis.com/project-spark-349416.appspot.com/generated/422204c3-e846-4b8c-b035-77983058c426.png"
                 alt="Support illustration"
                 width={600}
                 height={400}
