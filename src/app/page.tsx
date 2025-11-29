@@ -8,22 +8,22 @@ const roles = [
   {
     icon: <UserCog className="h-8 w-8 text-primary" />,
     title: 'Admin',
-    description: 'Manage-content, user roles, and ensure data security',
+    description: 'Ensures the platform is safe, secure, and running smoothly for all users.',
   },
   {
     icon: <User className="h-8 w-8 text-primary" />,
     title: 'Victim/Survivor',
-    description: 'Access resources, seek help, and connect with support',
+    description: 'A secure space to find resources, connect with professionals, and begin your healing journey.',
   },
   {
     icon: <Heart className="h-8 w-8 text-primary" />,
     title: 'Counsellor',
-    description: 'Provide support, guidance, and monitor progress',
+    description: 'Provides professional, confidential guidance and emotional support to help you navigate your path.',
   },
   {
     icon: <Gavel className="h-8 w-8 text-primary" />,
     title: 'Legal Advisor',
-    description: 'Offer legal advice, update legal resources, and assist with legal actions',
+    description: 'Offers expert legal advice to help you understand your rights and explore your options.',
   },
 ];
 
@@ -52,10 +52,10 @@ export default function HomePage() {
               <div className="flex flex-col justify-center space-y-4">
                 <div className="space-y-2">
                   <h1 className="text-3xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none font-headline">
-                    Gender-responsive Mechanism to Combat Domestic Violence
+                    A Confidential Path to Safety and Support
                   </h1>
                   <p className="max-w-[600px] text-muted-foreground md:text-xl">
-                    Develop a web app that offers resources and support for people facing domestic violence.
+                    EmpowerPath provides a secure and anonymous web application connecting survivors of domestic violence with essential resources, professional counseling, and legal advice.
                   </p>
                 </div>
                 <div className="flex flex-col gap-2 min-[400px]:flex-row">
@@ -64,7 +64,7 @@ export default function HomePage() {
                   </Button>
                 </div>
                 <Image
-                  src="https://picsum.photos/seed/empower/600/400"
+                  src="https://picsum.photos/seed/helping/600/400"
                   alt="Support illustration"
                   width={600}
                   height={400}
