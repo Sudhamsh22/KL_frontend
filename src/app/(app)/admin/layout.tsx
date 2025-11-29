@@ -23,7 +23,7 @@ export default function AdminLayout({
         <h2 className="text-2xl font-semibold tracking-tight">Admin Portal</h2>
         <p className="text-muted-foreground">
           Manage application users, roles, and content.
-        p>
+        </p>
       </div>
       <Tabs value={activeTab} className="w-full">
         <TabsList>

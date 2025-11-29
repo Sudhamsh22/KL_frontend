@@ -31,7 +31,7 @@ export const resources: Resource[] = [
     id: '3',
     category: 'Counseling',
     title: 'New Beginnings Counseling Center',
-    description' : 'Individual and group therapy sessions to support healing and recovery.',
+    description: 'Individual and group therapy sessions to support healing and recovery.',
     contact: 'Book online at newbeginnings.com',
     imageUrl: 'https://picsum.photos/seed/counseling/600/400',
     imageHint: 'therapy session'
@@ -57,7 +57,7 @@ export const resources: Resource[] = [
   {
     id: '6',
     category: 'Legal Aid',
-    title 'Pathways Legal',
+    title: 'Pathways Legal',
     description: 'Guiding you through legal processes with compassion and expertise.',
     contact: 'info@pathwayslegal.com',
     imageUrl: 'https://picsum.photos/seed/pathways/600/400',
