@@ -20,7 +20,6 @@ const pathToTitle: { [key: string]: string } = {
   '/resources': 'Resource Directory',
   '/legal-rights': 'Legal Rights Information',
   '/messages': 'Secure Messages',
-  '/safety-plan': 'Personalized Safety Plan',
   '/progress': 'Progress Monitoring',
   '/admin/users': 'User Management',
   '/admin/content': 'Content Management',

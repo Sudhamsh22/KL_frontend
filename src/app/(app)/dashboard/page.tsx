@@ -24,12 +24,6 @@ const featureCards = [
     icon: <Gavel className="h-8 w-8 text-primary" />,
   },
   {
-    title: 'Safety Plan',
-    description: 'Create a personalized safety plan with our AI assistant.',
-    href: '/safety-plan',
-    icon: <Shield className="h-8 w-8 text-primary" />,
-  },
-  {
     title: 'Secure Messages',
     description: 'View messages from your counselors and advisors.',
     href: '/messages',
@@ -61,7 +55,7 @@ export default function DashboardPage() {
         </div>
       </Card>
 
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {featureCards.map((feature) => (
           <Card key={feature.title} className="flex flex-col transition-all hover:shadow-lg">
             <CardHeader className="flex flex-row items-center justify-between pb-2">

@@ -35,7 +35,6 @@ const navItems = [
   { href: '/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
   { href: '/resources', icon: Library, label: 'Resources' },
   { href: '/legal-rights', icon: Gavel, label: 'Legal Rights' },
-  { href: '/safety-plan', icon: Shield, label: 'Safety Plan' },
   { href: '/messages', icon: MessageSquare, label: 'Messages' },
   { href: '/progress', icon: BarChart3, label: 'Progress' },
 ];
