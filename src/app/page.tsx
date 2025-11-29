@@ -8,22 +8,22 @@ const roles = [
   {
     icon: <UserCog className="h-8 w-8 text-primary" />,
     title: 'Admin',
-    description: 'Ensures the platform is safe, secure, and running smoothly for all users.',
+    description: 'Manages the platform, ensuring safety and functionality for all users.',
   },
   {
     icon: <User className="h-8 w-8 text-primary" />,
     title: 'Victim/Survivor',
-    description: 'A secure space to find resources, connect with professionals, and begin your healing journey.',
+    description: 'Access a secure space for resources and support on your path to healing.',
   },
   {
     icon: <Heart className="h-8 w-8 text-primary" />,
     title: 'Counsellor',
-    description: 'Provides professional, confidential guidance and emotional support to help you navigate your path.',
+    description: 'Provide professional, confidential guidance to support survivors.',
   },
   {
     icon: <Gavel className="h-8 w-8 text-primary" />,
     title: 'Legal Advisor',
-    description: 'Offers expert legal advice to help you understand your rights and explore your options.',
+    description: 'Offer expert legal advice to help users understand their rights and options.',
   },
 ];
 
