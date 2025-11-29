@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { HeartHandshake, Shield, Users, Gavel, UserCog, Heart, User } from 'lucide-react';
+import { HeartHandshake, UserCog, User, Heart, Gavel } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 
@@ -48,7 +48,7 @@ export default function HomePage() {
       <main className="flex-1">
         <section className="w-full py-12 md:py-24 lg:py-32">
           <div className="container px-4 md:px-6">
-            <div className="grid gap-6 lg:grid-cols-2 lg:gap-12 xl:grid-cols-2">
+            <div className="grid gap-6 lg:grid-cols-2 lg:gap-12">
               <div className="flex flex-col justify-center space-y-4">
                 <div className="space-y-2">
                   <h1 className="text-3xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none font-headline">
@@ -63,42 +63,32 @@ export default function HomePage() {
                     <Link href="/signup">Get Started</Link>
                   </Button>
                 </div>
+                <Image
+                  src="https://storage.googleapis.com/project-spark-349416.appspot.com/generated/422204c3-e846-4b8c-b035-77983058c426.png"
+                  alt="Support illustration"
+                  width={600}
+                  height={400}
+                  className="mx-auto aspect-video overflow-hidden rounded-xl object-contain sm:w-full"
+                  data-ai-hint="support counseling"
+                />
               </div>
-               <Image
-                src="https://storage.googleapis.com/project-spark-349416.appspot.com/generated/422204c3-e846-4b8c-b035-77983058c426.png"
-                alt="Support illustration"
-                width={600}
-                height={400}
-                className="mx-auto aspect-video overflow-hidden rounded-xl object-cover sm:w-full lg:order-last"
-                data-ai-hint="support counseling"
-              />
-            </div>
-          </div>
-        </section>
-        <section className="w-full py-12 md:py-24 lg:py-32 bg-muted">
-          <div className="container space-y-12 px-4 md:px-6">
-            <div className="flex flex-col items-center justify-center space-y-4 text-center">
-              <div className="space-y-2">
-                <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Our User Roles</h2>
-                 <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                  Dedicated roles to provide comprehensive and tailored support.
-                </p>
+              <div className="flex flex-col justify-center space-y-4">
+                {roles.map((role) => (
+                  <Card key={role.title} className="w-full">
+                    <CardHeader className="flex flex-row items-center gap-4 space-y-0">
+                      <div className="bg-muted p-3 rounded-md">
+                        {role.icon}
+                      </div>
+                      <div>
+                        <CardTitle>{role.title}</CardTitle>
+                        <p className="text-sm text-muted-foreground">
+                          {role.description}
+                        </p>
+                      </div>
+                    </CardHeader>
+                  </Card>
+                ))}
               </div>
-            </div>
-            <div className="mx-auto grid items-start gap-8 sm:max-w-4xl sm:grid-cols-2 md:gap-12 lg:max-w-5xl lg:grid-cols-4">
-              {roles.map((role) => (
-                <Card key={role.title}>
-                  <CardHeader className="pb-4 items-center">
-                    {role.icon}
-                    <CardTitle className="mt-2 text-center">{role.title}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-muted-foreground text-center">
-                      {role.description}
-                    </p>
-                  </CardContent>
-                </Card>
-              ))}
             </div>
           </div>
         </section>
