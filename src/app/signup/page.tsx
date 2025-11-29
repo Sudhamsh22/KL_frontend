@@ -20,10 +20,10 @@ export default function SignupPage() {
   };
 
   return (
-    <div className="flex items-center justify-center min-h-screen bg-background py-12">
-      <Card className="mx-auto max-w-sm w-full">
+    <div className="flex min-h-screen flex-col items-center justify-center bg-background p-4">
+      <Card className="w-full max-w-sm">
         <CardHeader className="text-center">
-           <div className="flex justify-center mb-4">
+           <div className="mb-4 flex justify-center">
              <HeartHandshake className="h-10 w-10 text-primary" />
           </div>
           <CardTitle className="text-2xl font-bold">Create an Account</CardTitle>
