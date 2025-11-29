@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { HeartHandshake, UserCog, User, Heart, Gavel } from 'lucide-react';
+import { Card, CardHeader, CardTitle } from '@/components/ui/card';
+import { Heart, Gavel, HeartHandshake, User, UserCog } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 
@@ -64,12 +64,12 @@ export default function HomePage() {
                   </Button>
                 </div>
                 <Image
-                  src="https://storage.googleapis.com/project-spark-349416.appspot.com/generated/422204c3-e846-4b8c-b035-77983058c426.png"
+                  src="https://picsum.photos/seed/empower/600/400"
                   alt="Support illustration"
                   width={600}
                   height={400}
                   className="mx-auto aspect-video overflow-hidden rounded-xl object-contain sm:w-full"
-                  data-ai-hint="support counseling"
+                  data-ai-hint="helping hand"
                 />
               </div>
               <div className="flex flex-col justify-center space-y-4">
