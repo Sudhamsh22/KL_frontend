@@ -19,14 +19,14 @@ export default function AppLayout({
           <SidebarNav />
         </Sidebar>
         <SidebarRail />
-        <SidebarInset>
-          <div className="flex flex-col">
-            <Header />
+        <div className="flex flex-col group-has-[[data-variant=inset]]:bg-sidebar">
+          <Header />
+          <SidebarInset>
             <main className="flex-1 overflow-y-auto p-4 md:p-6 lg:p-8">
               {children}
             </main>
-          </div>
-        </SidebarInset>
+          </SidebarInset>
+        </div>
       </div>
     </SidebarProvider>
   );
