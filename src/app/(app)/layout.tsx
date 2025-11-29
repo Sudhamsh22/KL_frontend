@@ -20,8 +20,12 @@ export default function AppLayout({
         </Sidebar>
         <SidebarRail />
         <SidebarInset>
-          <Header />
-          <main className="p-4 md:p-6 lg:p-8">{children}</main>
+          <div className="flex flex-col">
+            <Header />
+            <main className="flex-1 overflow-y-auto p-4 md:p-6 lg:p-8">
+              {children}
+            </main>
+          </div>
         </SidebarInset>
       </div>
     </SidebarProvider>
